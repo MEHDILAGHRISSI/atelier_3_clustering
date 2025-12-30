@@ -5,7 +5,7 @@
 **Faculté des Sciences et Techniques de Tanger**  
 **Département Génie Informatique**  
 **Machine Learning - LSI S4**  
-**Année Académique : 2023/2024**
+**Année Académique : 2025/2026**
 
 ---
 
@@ -902,14 +902,14 @@ Espace disque : 100 MB
 
 ---
 
-**Auteur** : [Votre Nom]  
+**Auteur** : Mehdi LAGHRISSI
 **Encadrant** : Pr. EL AACHAK LOTFI  
 **Date** : 24 Décembre 2024  
 **Université** : Abdelmalek Essaadi - FST Tanger  
 **Département** : Génie Informatique  
-**Cycle** : Ingénieur LSI S4  
+**Cycle** : Ingénieur LSI S3  
 **Module** : Machine Learning  
-**Année** : 2023/2024
+**Année** : 2025/2026
 
 ---
 
